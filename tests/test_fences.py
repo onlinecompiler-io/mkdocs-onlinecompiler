@@ -15,11 +15,14 @@ def collect(markdown, answer="RUNNER"):
 
 
 def test_every_compiler_is_listed():
-    assert len(LANGUAGES) == 48
+    assert len(LANGUAGES) == 55
 
 
 def test_names_resolve_to_compiler_ids():
     assert compiler_for("python") == "python-3.14"
+    assert compiler_for("python-3.15") == "python-3.15"
+    assert compiler_for("cpp23") == "g++-15-cpp23"
+    assert compiler_for("c++23") == "g++-15-cpp23"
     assert compiler_for("PY") == "python-3.14"
     assert compiler_for("c++") == "g++-15"
     assert compiler_for("sql") == "sqlite-3"
