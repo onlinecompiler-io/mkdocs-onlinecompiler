@@ -93,7 +93,7 @@ Yes. The code is in the page's HTML as text, so search engines and the site's ow
 
 ### What do readers' runs cost?
 
-Widget keys are free. Runs count towards your OnlineCompiler.io account's allowance; the Free plan includes 100,000 runs a month. Give the key its own monthly limit to cap what a public page can use.
+Widget keys are free. Runs count towards your OnlineCompiler.io account's allowance; the Free plan includes 50,000 runs a month. Give the key its own monthly limit to cap what a public page can use.
 
 ### Is the widget key secret?
 
